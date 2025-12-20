@@ -15,46 +15,7 @@ Built on a powerful node-based interface, ComfyUI offers a modular approach to S
 ComfyUI is built on top of the ComfyUI framework, which is a modular and extensible architecture that allows users to create their own custom nodes and pipelines. This makes it a favorite for power users who want to experiment with advanced techniques like multi-stage upscaling, ControlNet integration, and custom model chaining.
 
 
-```mermaid
-graph LR
-    %% Setting the line style to linear (straight)
-    linkStyle default interpolate linear
 
-    subgraph Loaders
-        A[Load Checkpoint]
-    end
-
-    subgraph Conditioning
-        B[CLIP Text Encode <br/>'Positive Prompt']
-        C[CLIP Text Encode <br/>'Negative Prompt']
-    end
-
-    subgraph Latent_Space
-        D[Empty Latent Image]
-    end
-
-    subgraph Processing
-        E[KSampler]
-    end
-
-    subgraph Output
-        F[VAE Decode]
-        G[Save Image]
-    end
-
-    %% Connections
-    A -- MODEL --> E
-    A -- CLIP --> B
-    A -- CLIP --> C
-    
-    B -- CONDITIONING --> E
-    C -- CONDITIONING --> E
-    D -- LATENT --> E
-    
-    E -- LATENT --> F
-    A -- VAE --> F
-    F -- IMAGE --> G
-```
 
 ### Key Benefits of ComfyUI
 
