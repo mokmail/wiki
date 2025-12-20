@@ -4,6 +4,7 @@ description: 'ComfyUI is a free and open-source AI image generator that allows y
 pubDate: 'Dec 18 2025'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 testvalue: 'testvalue'
+layout: wikilayout
 ---
 
 ## What is ComfyUI?
